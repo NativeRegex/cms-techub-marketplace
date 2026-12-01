@@ -34,6 +34,42 @@ export default function Home() {
         </div>
       </section>
 
+      {/* TRUST BAR */}
+      <div className="trust-bar">
+        <span className="trust-label">Trusted by:</span>
+        <span className="trust-item">Kaimosi Friends University</span>
+        <span className="trust-item">KAFU Sports League</span>
+        <span className="trust-item">CMS Techub Clients</span>
+        <span className="trust-item">Kenya IT Services</span>
+      </div>
+
+      {/* WHY CHOOSE US */}
+      <section className="section">
+        <div className="text-center mb-12">
+          <h2>Why Choose <span className="text-gradient">CMS Techub</span></h2>
+          <p className="text-[#8B98A5] max-w-2xl mx-auto mt-4">
+            Real deployments, secure infrastructure, and hands-on expertise — not just promises.
+          </p>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="feature-card">
+            <div className="feature-icon">🚀</div>
+            <h3>Real Deployed Projects</h3>
+            <p>4 live production apps running on Render and Netlify — all publicly accessible.</p>
+          </div>
+          <div className="feature-card">
+            <div className="feature-icon">🔒</div>
+            <h3>Secure by Default</h3>
+            <p>JWT authentication, HTTPS everywhere, and zero hardcoded secrets in production.</p>
+          </div>
+          <div className="feature-card">
+            <div className="feature-icon">📍</div>
+            <h3>Kakamega-Based, Kenya-Wide</h3>
+            <p>Local presence in Western Kenya, serving clients across the country remotely.</p>
+          </div>
+        </div>
+      </section>
+
       {/* SERVICES PREVIEW */}
       <section className="py-16">
         <div className="flex justify-between items-end mb-8 flex-wrap gap-4">

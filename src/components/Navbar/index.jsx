@@ -31,10 +31,8 @@ export default function Navbar() {
             <li key={l.to}>
               <Link
                 to={l.to}
-                className={`text-sm font-medium tracking-wide uppercase transition ${
-                  isActive(l.to)
-                    ? 'text-[#00F0C8]'
-                    : 'text-[#8B98A5] hover:text-[#00F0C8]'
+                className={`text-sm font-medium tracking-wide uppercase transition-colors ${
+                  isActive(l.to) ? 'text-[#00F0C8]' : 'text-[#8B98A5] hover:text-[#00F0C8]'
                 }`}
               >
                 {l.label}

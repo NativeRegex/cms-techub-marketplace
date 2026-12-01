@@ -19,7 +19,7 @@ export const SERVICES = [
     title: 'Web Development',
     category: 'Development',
     price: 'From KES 15,000',
-    icon: '🌐',
+    icon: 'code',
     description:
       'Custom websites and web applications built with modern stacks — Spring Boot, React, and PostgreSQL. From simple landing pages to full admin dashboards.',
     features: [
@@ -34,7 +34,7 @@ export const SERVICES = [
     title: 'Networking Setup & Support',
     category: 'Infrastructure',
     price: 'From KES 8,000',
-    icon: '🔌',
+    icon: 'wifi',
     description:
       'Complete networking solutions — LAN/WAN setup, router configuration, Wi-Fi deployment, and troubleshooting for homes and small businesses.',
     features: [
@@ -49,7 +49,7 @@ export const SERVICES = [
     title: 'Computer Hardware Repair',
     category: 'Hardware',
     price: 'From KES 1,500',
-    icon: '🔧',
+    icon: 'wrench',
     description:
       'Professional computer repair and maintenance — diagnostics, hardware installation, component replacement, and system assembly.',
     features: [
@@ -64,7 +64,7 @@ export const SERVICES = [
     title: 'Software Installation & Recovery',
     category: 'Software',
     price: 'From KES 1,000',
-    icon: '💻',
+    icon: 'server',
     description:
       'Operating system installation (Windows, Linux), driver setup, virus removal, data backup, and system recovery.',
     features: [
@@ -79,7 +79,7 @@ export const SERVICES = [
     title: 'Cybersecurity & Ethical Hacking',
     category: 'Security',
     price: 'From KES 10,000',
-    icon: '🛡️',
+    icon: 'shield',
     description:
       'Vulnerability assessments, penetration testing, and security audits using Kali Linux tools — nmap, Metasploit, Wireshark, and Burp Suite.',
     features: [
@@ -94,7 +94,7 @@ export const SERVICES = [
     title: 'Database Design',
     category: 'Development',
     price: 'From KES 6,000',
-    icon: '🗄️',
+    icon: 'database',
     description:
       'Design and optimization of MySQL, PostgreSQL, and Supabase databases — schema design, indexing, and query optimization.',
     features: [
@@ -109,7 +109,7 @@ export const SERVICES = [
     title: 'IT Tutoring & Training',
     category: 'Training',
     price: 'From KES 2,000/hr',
-    icon: '🎓',
+    icon: 'book',
     description:
       'One-on-one tutoring on programming (Java, Python, C), Linux basics, cybersecurity, and web development fundamentals.',
     features: [
@@ -124,7 +124,7 @@ export const SERVICES = [
     title: 'IT Consultancy',
     category: 'Consulting',
     price: 'Custom quote',
-    icon: '💡',
+    icon: 'cloud',
     description:
       'Strategic IT consultancy for small businesses — technology audits, digital transformation advice, and IT cost optimization.',
     features: [
@@ -222,7 +222,7 @@ export const PRODUCTS = [
     category: 'Software',
     price: 'KES 1,500',
     description: '1-year antivirus license (Kaspersky / Bitdefender). Protects one device — Windows, macOS, or Android.',
-    icon: '🛡️',
+    icon: 'shield',
   },
   {
     id: 11,

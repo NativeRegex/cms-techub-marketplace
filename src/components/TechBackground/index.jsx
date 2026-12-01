@@ -120,5 +120,19 @@ export default function TechBackground() {
     };
   }, []);
 
-  return <canvas id="tech-bg" ref={canvasRef} />;
+  return (
+    <canvas
+      id="tech-bg"
+      ref={canvasRef}
+      style={{
+        position: 'fixed',
+        top: 0,
+        left: 0,
+        width: '100%',
+        height: '100%',
+        zIndex: 0,
+        pointerEvents: 'none',
+      }}
+    />
+  );
 }
